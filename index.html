@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resume</title>
+  <meta name="description" content="">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top bar: navigation + actions (hidden when printing) -->
+  <div class="topbar no-print" id="topbar">
+    <nav class="nav" id="nav" aria-label="Resume sections"></nav>
+    <div class="actions" id="actions"></div>
+  </div>
+
+  <main class="page" id="page">
+    <!-- Header / contact block (filled by script.js) -->
+    <section class="hero" id="hero" aria-label="Contact"></section>
+
+    <!-- Two-column layout: main + side (filled by script.js) -->
+    <div class="layout" id="layout">
+      <div class="col col-main" id="col-main"></div>
+      <aside class="col col-side" id="col-side"></aside>
+    </div>
+  </main>
+
+  <footer class="footer no-print" id="footer"></footer>
+
+  <noscript>
+    <p class="noscript">This resume needs JavaScript enabled to load its content.</p>
+  </noscript>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
