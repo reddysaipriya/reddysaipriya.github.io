@@ -150,7 +150,17 @@
     hero.appendChild(el('h1', { cls: 'name', text: h.name || '' }));
     if (h.title) hero.appendChild(el('p', { cls: 'role', text: h.title }));
 
-    var contacts = (h.contacts || []).filter(isOn);
+    // Public contacts from config.js, plus optional PRIVATE ones from config.private.js
+    // (that file exists only on your computer and is never published).
+    var contacts = (h.contacts || []).slice();
+    var priv = window.RESUME_PRIVATE;
+    if (priv && Array.isArray(priv.contacts)) {
+      priv.contacts.forEach(function (c) {
+        var pos = typeof c.insertAt === 'number' ? Math.min(c.insertAt, contacts.length) : contacts.length;
+        contacts.splice(pos, 0, c);
+      });
+    }
+    contacts = contacts.filter(isOn);
     if (contacts.length) {
       hero.appendChild(el('ul', { cls: 'contacts' }, contacts.map(function (c) {
         var href = safeUrl(c.href);
