@@ -180,8 +180,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   .contacts { grid-template-columns: repeat(3, 1fr); gap: 4px 14px; }
   .contact { font-size: 9pt; }
 
-  .layout { grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr); gap: 14px; }
-  .layout.single { grid-template-columns: minmax(0, 1fr); }
+  /* one column in print too, so the PDF matches what you see on screen */
+  .layout, .layout.single { grid-template-columns: minmax(0, 1fr); gap: 10px; }
   .col { gap: 10px; }
 
   .section { border: 0; border-radius: 0; padding: 0; }

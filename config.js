@@ -84,6 +84,22 @@ window.RESUME_CONFIG = {
       ]
     },
 
+    /* ---------------- PYTHON SECURITY TOOLS ---------------- */
+    {
+      id: "python-tools", title: "Python Security Tools (GitHub)", type: "cards", column: "main", enabled: true,
+      items: [
+        { enabled: true, title: "SOC Log Analyzer",
+          description: "Python tool that detects brute force, password spraying and success-after-failure logins in SSH and Windows logs, mapped to MITRE ATT&CK. Unit-tested on synthetic logs.",
+          link: "", tags: ["Python"] },
+        { enabled: true, title: "Phishing Email Analyzer",
+          description: "Python tool that triages .eml files: headers, SPF/DKIM/DMARC, links, attachments and IOCs, with a risk score. Unit-tested on synthetic emails.",
+          link: "", tags: ["Python"] },
+        { enabled: true, title: "Network Anomaly Detector",
+          description: "Python tool that finds port scans, beaconing, data exfiltration and DNS tunneling in flow and DNS logs. Unit-tested on synthetic data.",
+          link: "", tags: ["Python"] }
+      ]
+    },
+
     /* ---------------- ACADEMIC PROJECTS ---------------- */
     {
       id: "academic-projects", title: "Academic Projects", type: "cards", column: "main", enabled: true,
