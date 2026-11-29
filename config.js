@@ -171,7 +171,7 @@ window.RESUME_CONFIG = {
     {
       id: "education", title: "Education", type: "timeline", column: "side", enabled: true,
       items: [
-        { enabled: true, title: "Bachelor of Science: Computer Science", subtitle: "Malla Reddy University", location: "Hyderabad, India", period: "04/2026", bullets: [] },
+        { enabled: true, title: "Bachelor of Technology: Computer Science", subtitle: "Malla Reddy University", location: "Hyderabad, India", period: "04/2026", bullets: [] },
         { enabled: true, title: "Intermediate: MPC", subtitle: "SR Junior College For Girls", location: "Karimnagar, India", period: "03/2022", bullets: [] },
         { enabled: true, title: "SSC: Secondary Education", subtitle: "Sri Rama Vidhya Mandir School", location: "Mallial, India", period: "03/2020", bullets: [] }
       ]
