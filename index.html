@@ -5,26 +5,32 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Resume</title>
   <meta name="description" content="">
-  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=14">
 </head>
 <body>
 
-  <!-- Top bar: navigation + actions (hidden when printing) -->
-  <div class="topbar no-print" id="topbar">
+  <!-- Sticky navigation bar (hidden when printing) -->
+  <header class="navbar no-print" id="navbar">
+    <a class="brand" id="brand" href="#top"></a>
     <nav class="nav" id="nav" aria-label="Resume sections"></nav>
-    <div class="actions" id="actions"></div>
-  </div>
-
-  <main class="page" id="page">
-    <!-- Header / contact block (filled by script.js) -->
-    <section class="hero" id="hero" aria-label="Contact"></section>
-
-    <!-- Two-column layout: main + side (filled by script.js) -->
-    <div class="layout" id="layout">
-      <div class="col col-main" id="col-main"></div>
-      <aside class="col col-side" id="col-side"></aside>
+    <div class="nav-tools">
+      <div class="theme-picker" id="theme-picker" role="group" aria-label="Colour theme"></div>
+      <button class="icon-btn" id="mode-btn" type="button" aria-label="Switch light or dark mode"></button>
+      <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false"></button>
     </div>
-  </main>
+  </header>
+
+  <!-- Hero: name, role, contacts, actions (filled by script.js) -->
+  <section class="hero" id="top" aria-label="Introduction">
+    <canvas class="hero-bg no-print" id="hero-bg" aria-hidden="true"></canvas>
+    <div class="hero-inner" id="hero"></div>
+  </section>
+
+  <!-- All resume sections (filled by script.js) -->
+  <main class="sections" id="sections"></main>
 
   <footer class="footer no-print" id="footer"></footer>
 
@@ -32,9 +38,9 @@
     <p class="noscript">This resume needs JavaScript enabled to load its content.</p>
   </noscript>
 
-  <script src="config.js"></script>
+  <script src="config.js?v=14"></script>
   <!-- Optional, local-only: phone number etc. Not published (see .gitignore). -->
-  <script src="config.private.js"></script>
-  <script src="script.js"></script>
+  <script src="config.private.js?v=14"></script>
+  <script src="script.js?v=14"></script>
 </body>
 </html>
